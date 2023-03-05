@@ -80,8 +80,8 @@ In summary.rq(xi, U = U, ...) : 2216 non-positive fis
 
 ![](https://s2.loli.net/2023/03/01/iljmfa2syXADdBL.jpg)
 
-![Image](![](https://s2.loli.net/2023/03/01/iljmfa2syXADdBL.jpg))
-![[Pasted image 20230228101540.jpg]]
+
+
 
 #### Definition
 
@@ -177,9 +177,7 @@ Note. 95% CI, 95% confidence intervals. All estimations were adjusted for grade 
 
 #### Fig.2 
 
-![[Pasted image 20230228193927.png]]
-![Image](J:\onedrive_new\OneDrive\Documents\BookProjectPro\08-Assets\Pasted image 20230228193927.png)
-![Image](J:\onedrive_new\OneDrive\Documents\BookProjectPro\08-Assets\test.jpg)
+![](https://s2.loli.net/2023/03/01/yWF5IoG3pbvrkj4.png)
 
 Quantile regressions predicting interpersonal sensitivity at the 0.05–0.95 quantile. Coefficients (β) for the associations of interpersonal sensitivity with parental rearing across 0.05–0.95 quantile. The black solid horizontal line represents β = 0, black dots represent the estimated coefficients and the grey area represents 95%CI of the corresponding parameters. All estimations were adjusted for grades, sex, survey years
 
@@ -188,10 +186,10 @@ Quantile regressions predicting interpersonal sensitivity at the 0.05–0.95 qua
 产前随访次数和出生体重的分位数回归图
 
 
-![Image](J:\onedrive_new\OneDrive\Documents\BookProjectPro\08-Assets\test.jpg)
+![](https://s2.loli.net/2023/03/01/bcVR3tX1x7yWQkL.jpg)
 
-![Image](J:\onedrive_new\OneDrive\Documents\BookProjectPro\08-Assets\test2.jpg)
 
+![](https://s2.loli.net/2023/03/01/Js6oL4GXzE87kMU.jpg)
 
 
 

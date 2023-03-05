@@ -2,7 +2,11 @@
 Statistics learning roadmap
 
 线性回归[[Linear regression]]
+
 分位数回归[[Quantile regression]]
+
 logistic回归[[Logistic regression]]
+
 多分类logistic回归[[Multinomial logistic regression]]
+
 cox比例风险模型[[Cox proportional hazards model]]

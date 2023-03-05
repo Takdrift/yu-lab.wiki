@@ -65,5 +65,7 @@ In addition: Warning message:
 In summary.rq(xi, U = U, ...) : 2216 non-positive fis
 
 
+这里的报错应该是涉及到矩阵求解的问题，我查阅了奇异矩阵（singular matrix）相关资料，以下为百度百科提供的奇异矩阵的相关词条。
+
 首先，看这个矩阵是不是方阵（即行数和列数相等的矩阵。若行数和列数不相等，那就谈不上奇异矩阵和[非奇异矩阵](https://baike.baidu.com/item/%E9%9D%9E%E5%A5%87%E5%BC%82%E7%9F%A9%E9%98%B5?fromModule=lemma_inlink)）。 然后，再看此矩阵的行列式|A|是否等于0，若等于0，称矩阵A为奇异矩阵；若不等于0，称矩阵A为非奇异矩阵。 同时，由|A|≠0可知矩阵A可逆，这样可以得出另外一个重要结论:[可逆矩阵](https://baike.baidu.com/item/%E5%8F%AF%E9%80%86%E7%9F%A9%E9%98%B5?fromModule=lemma_inlink)就是非奇异矩阵，非奇异矩阵也是可逆矩阵。　如果A为奇异矩阵，则AX=0有无穷解，AX=b有无穷解或者无解。如果A为非奇异矩阵，则AX=0有且只有唯一[零解](https://baike.baidu.com/item/%E9%9B%B6%E8%A7%A3?fromModule=lemma_inlink)，AX=b有唯一解。
 而在线性回归中如果自变量数目大于样本数，也会出现奇异矩阵导致无法求解。[^3]

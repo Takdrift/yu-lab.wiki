@@ -1,3 +1,5 @@
 Statistics learning roadmap
 
-./Linear Regression
+
+[Linear regression](Linear regression)
+

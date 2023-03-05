@@ -247,7 +247,6 @@ W_i^{\mathrm{FM}} & =\frac{Z_i-\operatorname{Pr}\left(Z=1 \mid X_i\right)}{\oper
 \end{aligned} \tag 4
 $$
 
-
 $$
 W_i^{FM+} = E(W^{FM}|Y_i,D_i) \tag 5
 $$

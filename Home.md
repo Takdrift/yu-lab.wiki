@@ -13,3 +13,6 @@ logistic回归[[Logistic regression]]
 cox比例风险模型[[Cox proportional hazards model]]
 
 Chow test [[Chow test]]
+
+
+Biomarkers for different outcomes[[Biomarkers for different outcomes]]

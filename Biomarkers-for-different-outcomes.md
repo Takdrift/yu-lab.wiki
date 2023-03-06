@@ -12,8 +12,13 @@
 | miRNA 表达                                 | 血液/唾液/颊粘膜细胞 | 0.60-0.80[^6]     | 0.70-0.90[^6]     | 中等[^6]   | 短/中等[^6] |
 
 [^1]: [Biomarkers for predicting spontaneous preterm birth: an umbrella systematic review - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/28274163/)
-[^2]:[Prediction of Preterm Birth: Maternal Characteristics, Ultrasound Markers, and Biomarkers: An Updated Overview - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/30405914/)
-[^3]:[Early-Phase Studies of Biomarkers: What Target Sensitivity and Specificity Values Might Confer Clinical Utility? - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/27001493/)
-[^4]:[Epigenetic biomarkers and preterm birth - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/32551139/)
-[^5]:[Preterm birth buccal cell epigenetic biomarkers to facilitate preventative medicine | Scientific Reports (nature.com)](https://www.nature.com/articles/s41598-022-07262-9)
-[^6]:[Preterm birth buccal cell epigenetic biomarkers to facilitate preventative medicine - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/35232984/)
+
+[^2]: [Prediction of Preterm Birth: Maternal Characteristics, Ultrasound Markers, and Biomarkers: An Updated Overview - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/30405914/)
+
+[^3]: [Early-Phase Studies of Biomarkers: What Target Sensitivity and Specificity Values Might Confer Clinical Utility? - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/27001493/)
+
+[^4]: [Epigenetic biomarkers and preterm birth - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/32551139/)
+
+[^5]: [Preterm birth buccal cell epigenetic biomarkers to facilitate preventative medicine | Scientific Reports (nature.com)](https://www.nature.com/articles/s41598-022-07262-9)
+
+[^6]: [Preterm birth buccal cell epigenetic biomarkers to facilitate preventative medicine - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/35232984/)

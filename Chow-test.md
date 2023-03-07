@@ -9,6 +9,11 @@ library(emmeans) # 方案1
 m <- lm(Sepal.Width ~ Species*Sepal.Length, iris)
 pairs(emtrends(m, ~Species, var="Sepal.Length")) # from https://stats.stackexchange.com/questions/398737/pairwise-comparisons-of-regression-coefficients
 
+m <- lm(Sepal.Width ~ Species*Sepal.Length, iris) # 同方案1
+slopes <- emtrends(m1, 'Species', var = 'Sepal.Length') 
+pairs(slopes)
+
+
 
 ```
 

@@ -8,7 +8,11 @@ Statistics learning roadmap
 
 logistic回归[[Logistic-regression]]
 
+<<<<<<< HEAD
 多分类logistic回归 [[Multinomial-logistic-regression]]
+=======
+多分类logistic回归[[Multinomial-logistic-regression]]
+>>>>>>> 73278daf0a3998827f5288aa8113d1ca34472582
 
 cox比例风险模型[[Cox-proportional-hazards-model]]
 

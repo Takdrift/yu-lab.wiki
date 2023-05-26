@@ -1,17 +1,21 @@
-其他技巧
+# 其他技巧
+```R
 # 如果在R里面想要弄出自己想要的变量的向量，并且是需要输出到控制台，最后黏贴到脚本里面使用，可以这样，我们以R自带的数据框iris为例,正常用这句代码
 names(iris)
 # 控制台只会返回这个
-[1] "Sepal.Length" "Sepal.Width" "Petal.Length" "Petal.Width" "Species"
-
+```
+>[1] "Sepal.Length" "Sepal.Width"  "Petal.Length" "Petal.Width"  "Species"
+```R
 # 如果想要黏贴到脚本里面使用可以用这个函数
 dput(names(iris))
 # 返回这个
-c("Sepal.Length", "Sepal.Width", "Petal.Length", "Petal.Width",
+```
+>c("Sepal.Length", "Sepal.Width", "Petal.Length", "Petal.Width", 
 "Species")
 
-线性回归
-连续变量暴露
+# 线性回归
+## 连续变量暴露
+```R
 df <- data # your data set
 target <- "Your variable" 
 covar <- c( # 这里是你的协变量向量，如果你是三组模型，以此类推追加covar2协变量列，仿照36行的代码进一步生成模型3公式即可
@@ -79,7 +83,11 @@ write.table(x = res, # 你的结果
 
 
 
-分类变量暴露
+```
+
+## 分类变量暴露
+
+```R
 # 如果你的目标暴露是分类变量，运行下面这一段代码
 
 df <- data # your data set
@@ -146,8 +154,13 @@ write.table(x = res, # 你的结果
 			col.names = T # 数据框列名是否添加，看情况修改
 			)
 
-logistic回归
-分类变量暴露
+```
+
+
+# logistic回归
+
+## 分类变量暴露
+```R
 data <- df # 你的数据集
 outcome <- "Your outcome" # 你的结局
 target <- "Your exposure" # 你的暴露
@@ -237,4 +250,9 @@ res2 <- glm(formula = form, family = "binomial", data = df) %>%
 
 
 
-multinom回归
+```
+
+# multinom回归
+```R
+
+```

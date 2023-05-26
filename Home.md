@@ -4,15 +4,18 @@ Statistics learning roadmap
 
 线性回归[[Linear-regression]]
 
+
+层间回归系数的比较[Comparison-of-coefficients-across-groups]
+
 分位数回归[[Quantile-regression]]
 
 logistic回归[[Logistic-regression]]
 
-<<<<<<< HEAD
+
 多分类logistic回归 [[Multinomial-logistic-regression]]
-=======
+
 多分类logistic回归[[Multinomial-logistic-regression]]
->>>>>>> 73278daf0a3998827f5288aa8113d1ca34472582
+
 
 cox比例风险模型[[Cox-proportional-hazards-model]]
 
@@ -20,3 +23,5 @@ Chow test [[Chow-test]]
 
 
 Biomarkers for different outcomes[[Biomarkers-for-different-outcomes]]
+
+Other Skill[[Common-code-skill]]

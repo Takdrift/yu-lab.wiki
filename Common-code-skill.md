@@ -256,3 +256,44 @@ res2 <- glm(formula = form, family = "binomial", data = df) %>%
 ```R
 
 ```
+
+
+# 关于代码简洁性
+python中有这样一条代码的原则，就是不要重复，我们可以看到如果在跑代码的时候每次都要黏贴一大坨进去显然是不太合适的，因此，下面以线性回归为例，我们对函数进行封装，并且我会在下面示范如何进行分层回归。此外，我还会在下面示范如何快速生成所要运行的模型的公式。
+
+```R
+df <- data # your data set
+target <- "Your variable" 
+covar <- c( # 这里是你的协变量向量，如果你是三组模型，以此类推追加covar2协变量列，仿照36行的代码进一步生成模型3公式即可
+	"a",
+	"b"
+) 
+generateFormula <- 
+# 如果你的目标暴露是连续性变量，就运行下面这一段代码
+form <- paste0(outcome, "~", target) # 生成模型的公式此处为单因素模型
+res1 <- lm(formula = form, data = df) %>% # 线性回归
+  broom::tidy(x = ., conf.int = T) %>% # 生成需要的结果
+  dplyr::mutate( # 对结果进行整理
+    beta = sprintf("%.2f", estimate), # 生成beta，小数位数为2位，如果需要修改，就修改%.2f的2为任意你需要的小数位数，下面同理
+    up = sprintf("%.2f", conf.high), # 生成95%上限
+    low = sprintf("%.2f", conf.low), # 生成95%下限
+    # or95 = paste0(or, " (", low, ", ", up, ")"),
+    se = sprintf("%.2f", std.error), # 生成se
+    betase.s1 = paste0(beta, " (", se, ")") # 生成论文常见的beta (se)格式
+  ) %>% 
+  dplyr::mutate(
+    betase = case_when( # 此处是为了根据P值大小生成对应的95%置信区间，当然，如果有其他想要的格式只要对应生成betase列就可以
+      p.value < 0.05 & p.value >= 0.01 ~ paste0(betase.s1, "*"),
+      p.value < 0.01 & p.value >=0.001 ~ paste0(betase.s1, "$"),
+      p.value < 0.001 ~ paste0(betase.s1, "#"),
+      TRUE ~ betase.s1
+    )
+  ) %>% 
+  dplyr::select(term, betase) %>% # 选取变量名称和需要的beta se列
+  # pivot_wider(data = ., id_cols = term, names_from = y.level, values_from = -c(y.level, term)) %>% 
+  dplyr::slice(2) # 因为默认把target放在自变量第一个，因此选取第二行，第一行是intercept
+```
+
+
+
+

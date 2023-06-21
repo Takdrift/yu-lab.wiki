@@ -5,7 +5,7 @@ Statistics learning roadmap
 线性回归[[Linear-regression]]
 
 
-层间回归系数的比较[Comparison-of-coefficients-across-groups]
+层间回归系数的比较[[Comparison-of-coefficients-across-groups]]
 
 分位数回归[[Quantile-regression]]
 
